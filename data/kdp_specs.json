@@ -1,0 +1,242 @@
+{
+  "bleed_rule": "Add 0.125 in to outer width (trim_w + 0.125) and 0.125 in each to top & bottom (trim_h + 0.25). No bleed on inside gutter.",
+  "target_dpi": 300,
+  "reference_guide": "https://huepad.cc/guides/kdp-coloring-book-bleed-margins-and-dpi-specs",
+  "interior_tool": "https://huepad.cc/kdp-coloring-book-interior",
+  "trim_sizes": [
+    {
+      "trim_label": "5x8",
+      "trim_width_in": 5.0,
+      "trim_height_in": 8.0,
+      "bleed_width_in": 5.125,
+      "bleed_height_in": 8.25,
+      "no_bleed_300dpi_w_px": 1500,
+      "no_bleed_300dpi_h_px": 2400,
+      "bleed_300dpi_w_px": 1538,
+      "bleed_300dpi_h_px": 2475,
+      "common_use": "Fiction / Pocket"
+    },
+    {
+      "trim_label": "5.06x7.81",
+      "trim_width_in": 5.06,
+      "trim_height_in": 7.81,
+      "bleed_width_in": 5.185,
+      "bleed_height_in": 8.06,
+      "no_bleed_300dpi_w_px": 1518,
+      "no_bleed_300dpi_h_px": 2343,
+      "bleed_300dpi_w_px": 1555,
+      "bleed_300dpi_h_px": 2418,
+      "common_use": "UK B-Format"
+    },
+    {
+      "trim_label": "5.25x8",
+      "trim_width_in": 5.25,
+      "trim_height_in": 8.0,
+      "bleed_width_in": 5.375,
+      "bleed_height_in": 8.25,
+      "no_bleed_300dpi_w_px": 1575,
+      "no_bleed_300dpi_h_px": 2400,
+      "bleed_300dpi_w_px": 1612,
+      "bleed_300dpi_h_px": 2475,
+      "common_use": "Trade Paperback"
+    },
+    {
+      "trim_label": "5.5x8.5",
+      "trim_width_in": 5.5,
+      "trim_height_in": 8.5,
+      "bleed_width_in": 5.625,
+      "bleed_height_in": 8.75,
+      "no_bleed_300dpi_w_px": 1650,
+      "no_bleed_300dpi_h_px": 2550,
+      "bleed_300dpi_w_px": 1688,
+      "bleed_300dpi_h_px": 2625,
+      "common_use": "Digest / Journals"
+    },
+    {
+      "trim_label": "6x9",
+      "trim_width_in": 6.0,
+      "trim_height_in": 9.0,
+      "bleed_width_in": 6.125,
+      "bleed_height_in": 9.25,
+      "no_bleed_300dpi_w_px": 1800,
+      "no_bleed_300dpi_h_px": 2700,
+      "bleed_300dpi_w_px": 1838,
+      "bleed_300dpi_h_px": 2775,
+      "common_use": "Standard Trade / Non-Fiction"
+    },
+    {
+      "trim_label": "6.14x9.21",
+      "trim_width_in": 6.14,
+      "trim_height_in": 9.21,
+      "bleed_width_in": 6.265,
+      "bleed_height_in": 9.46,
+      "no_bleed_300dpi_w_px": 1842,
+      "no_bleed_300dpi_h_px": 2763,
+      "bleed_300dpi_w_px": 1880,
+      "bleed_300dpi_h_px": 2838,
+      "common_use": "Royal"
+    },
+    {
+      "trim_label": "6.69x9.61",
+      "trim_width_in": 6.69,
+      "trim_height_in": 9.61,
+      "bleed_width_in": 6.815,
+      "bleed_height_in": 9.86,
+      "no_bleed_300dpi_w_px": 2007,
+      "no_bleed_300dpi_h_px": 2883,
+      "bleed_300dpi_w_px": 2045,
+      "bleed_300dpi_h_px": 2958,
+      "common_use": "Pin-Up / Comics"
+    },
+    {
+      "trim_label": "7x10",
+      "trim_width_in": 7.0,
+      "trim_height_in": 10.0,
+      "bleed_width_in": 7.125,
+      "bleed_height_in": 10.25,
+      "no_bleed_300dpi_w_px": 2100,
+      "no_bleed_300dpi_h_px": 3000,
+      "bleed_300dpi_w_px": 2138,
+      "bleed_300dpi_h_px": 3075,
+      "common_use": "Workbooks / Textbooks"
+    },
+    {
+      "trim_label": "7.44x9.69",
+      "trim_width_in": 7.44,
+      "trim_height_in": 9.69,
+      "bleed_width_in": 7.565,
+      "bleed_height_in": 9.94,
+      "no_bleed_300dpi_w_px": 2232,
+      "no_bleed_300dpi_h_px": 2907,
+      "bleed_300dpi_w_px": 2270,
+      "bleed_300dpi_h_px": 2982,
+      "common_use": "Crown Quarto"
+    },
+    {
+      "trim_label": "7.5x9.25",
+      "trim_width_in": 7.5,
+      "trim_height_in": 9.25,
+      "bleed_width_in": 7.625,
+      "bleed_height_in": 9.5,
+      "no_bleed_300dpi_w_px": 2250,
+      "no_bleed_300dpi_h_px": 2775,
+      "bleed_300dpi_w_px": 2288,
+      "bleed_300dpi_h_px": 2850,
+      "common_use": "Large Workbooks"
+    },
+    {
+      "trim_label": "8x10",
+      "trim_width_in": 8.0,
+      "trim_height_in": 10.0,
+      "bleed_width_in": 8.125,
+      "bleed_height_in": 10.25,
+      "no_bleed_300dpi_w_px": 2400,
+      "no_bleed_300dpi_h_px": 3000,
+      "bleed_300dpi_w_px": 2438,
+      "bleed_300dpi_h_px": 3075,
+      "common_use": "Children's / Coloring Books"
+    },
+    {
+      "trim_label": "8.25x6",
+      "trim_width_in": 8.25,
+      "trim_height_in": 6.0,
+      "bleed_width_in": 8.375,
+      "bleed_height_in": 6.25,
+      "no_bleed_300dpi_w_px": 2475,
+      "no_bleed_300dpi_h_px": 1800,
+      "bleed_300dpi_w_px": 2512,
+      "bleed_300dpi_h_px": 1875,
+      "common_use": "Landscape Picture Books"
+    },
+    {
+      "trim_label": "8.25x8.25",
+      "trim_width_in": 8.25,
+      "trim_height_in": 8.25,
+      "bleed_width_in": 8.375,
+      "bleed_height_in": 8.5,
+      "no_bleed_300dpi_w_px": 2475,
+      "no_bleed_300dpi_h_px": 2475,
+      "bleed_300dpi_w_px": 2512,
+      "bleed_300dpi_h_px": 2550,
+      "common_use": "Square Picture / Coloring"
+    },
+    {
+      "trim_label": "8.5x8.5",
+      "trim_width_in": 8.5,
+      "trim_height_in": 8.5,
+      "bleed_width_in": 8.625,
+      "bleed_height_in": 8.75,
+      "no_bleed_300dpi_w_px": 2550,
+      "no_bleed_300dpi_h_px": 2550,
+      "bleed_300dpi_w_px": 2588,
+      "bleed_300dpi_h_px": 2625,
+      "common_use": "Square Coloring Books"
+    },
+    {
+      "trim_label": "8.5x11",
+      "trim_width_in": 8.5,
+      "trim_height_in": 11.0,
+      "bleed_width_in": 8.625,
+      "bleed_height_in": 11.25,
+      "no_bleed_300dpi_w_px": 2550,
+      "no_bleed_300dpi_h_px": 3300,
+      "bleed_300dpi_w_px": 2588,
+      "bleed_300dpi_h_px": 3375,
+      "common_use": "US Letter Coloring / Activity Books"
+    },
+    {
+      "trim_label": "8.27x11.69",
+      "trim_width_in": 8.27,
+      "trim_height_in": 11.69,
+      "bleed_width_in": 8.395,
+      "bleed_height_in": 11.94,
+      "no_bleed_300dpi_w_px": 2481,
+      "no_bleed_300dpi_h_px": 3507,
+      "bleed_300dpi_w_px": 2518,
+      "bleed_300dpi_h_px": 3582,
+      "common_use": "A4 Technical / Workbooks"
+    }
+  ],
+  "margins_by_page_count": [
+    {
+      "page_range": "24-150",
+      "min_pages": 24,
+      "max_pages": 150,
+      "inside_gutter_min_in": 0.375,
+      "outside_min_no_bleed_in": 0.25,
+      "outside_min_with_bleed_in": 0.375
+    },
+    {
+      "page_range": "151-300",
+      "min_pages": 151,
+      "max_pages": 300,
+      "inside_gutter_min_in": 0.5,
+      "outside_min_no_bleed_in": 0.25,
+      "outside_min_with_bleed_in": 0.375
+    },
+    {
+      "page_range": "301-500",
+      "min_pages": 301,
+      "max_pages": 500,
+      "inside_gutter_min_in": 0.625,
+      "outside_min_no_bleed_in": 0.25,
+      "outside_min_with_bleed_in": 0.375
+    },
+    {
+      "page_range": "501-700",
+      "min_pages": 501,
+      "max_pages": 700,
+      "inside_gutter_min_in": 0.75,
+      "outside_min_no_bleed_in": 0.25,
+      "outside_min_with_bleed_in": 0.375
+    },
+    {
+      "page_range": "701-828",
+      "min_pages": 701,
+      "max_pages": 828,
+      "inside_gutter_min_in": 0.875,
+      "outside_min_no_bleed_in": 0.25,
+      "outside_min_with_bleed_in": 0.375
+    }
+  ]
+}

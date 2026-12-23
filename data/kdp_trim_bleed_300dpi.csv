@@ -1,0 +1,17 @@
+trim_label,trim_width_in,trim_height_in,bleed_width_in,bleed_height_in,no_bleed_300dpi_w_px,no_bleed_300dpi_h_px,bleed_300dpi_w_px,bleed_300dpi_h_px,common_use
+5x8,5.0,8.0,5.125,8.25,1500,2400,1538,2475,Fiction / Pocket
+5.06x7.81,5.06,7.81,5.185,8.06,1518,2343,1555,2418,UK B-Format
+5.25x8,5.25,8.0,5.375,8.25,1575,2400,1612,2475,Trade Paperback
+5.5x8.5,5.5,8.5,5.625,8.75,1650,2550,1688,2625,Digest / Journals
+6x9,6.0,9.0,6.125,9.25,1800,2700,1838,2775,Standard Trade / Non-Fiction
+6.14x9.21,6.14,9.21,6.265,9.46,1842,2763,1880,2838,Royal
+6.69x9.61,6.69,9.61,6.815,9.86,2007,2883,2045,2958,Pin-Up / Comics
+7x10,7.0,10.0,7.125,10.25,2100,3000,2138,3075,Workbooks / Textbooks
+7.44x9.69,7.44,9.69,7.565,9.94,2232,2907,2270,2982,Crown Quarto
+7.5x9.25,7.5,9.25,7.625,9.5,2250,2775,2288,2850,Large Workbooks
+8x10,8.0,10.0,8.125,10.25,2400,3000,2438,3075,Children's / Coloring Books
+8.25x6,8.25,6.0,8.375,6.25,2475,1800,2512,1875,Landscape Picture Books
+8.25x8.25,8.25,8.25,8.375,8.5,2475,2475,2512,2550,Square Picture / Coloring
+8.5x8.5,8.5,8.5,8.625,8.75,2550,2550,2588,2625,Square Coloring Books
+8.5x11,8.5,11.0,8.625,11.25,2550,3300,2588,3375,US Letter Coloring / Activity Books
+8.27x11.69,8.27,11.69,8.395,11.94,2481,3507,2518,3582,A4 Technical / Workbooks
